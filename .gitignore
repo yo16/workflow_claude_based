@@ -1,0 +1,8 @@
+# Google サービスアカウントの認証情報（絶対にコミットしない）
+/secrets/
+*service-account*.json
+*credentials*.json
+
+/data/
+/logs/
+/output/
